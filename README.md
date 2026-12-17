@@ -69,7 +69,7 @@ Je ne me contente pas d'écrire du code : je comprends le problème métier, j'a
 | Projet | Description | Liens |
 |---|---|---|
 | **Plateforme de gestion d'adhérents** | API REST sécurisée (JWT, multi-rôles), documents, paiements, PostgreSQL, Docker, CI/CD, tests d'intégration. | [Présentation](https://github.com/Yao-DPK/OBC_App) |
-| **Portfolio** | Site personnel — Next.js, TypeScript, Tailwind, i18n FR/EN, Turborepo. | [Code](<repo-portfolio>) · [Site](https://portfolio-pyke-27.vercel.app) |
+| **Portfolio** | Site personnel — Next.js, TypeScript, Tailwind, i18n FR/EN, Turborepo. | [Code](https://github.com/Yao-DPK/Portfolio) · [Site](https://portfolio-pyke-27.vercel.app) |
 
 
 ---
