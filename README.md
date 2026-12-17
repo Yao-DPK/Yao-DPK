@@ -10,36 +10,35 @@
 
 ---
 
-## 🚀 À propos de moi
+## À propos de moi
 
 Ingénieur Logiciel diplômé de l'**ESIR – Université de Rennes 1** (double diplôme avec l'**INP-HB**), je conçois des applications web **scalables, performantes et centrées utilisateur**.
 
 Je ne me contente pas d'écrire du code : je comprends le problème métier, j'arbitre les trade-offs et je livre des solutions qui créent de la valeur.
 
-**🎯 Ce que je recherche :** un poste de **Software Engineer Full-Stack** où je pourrai avoir un impact concret et continuer à apprendre.
+**Ce que je recherche :** un poste de **Software Engineer Full-Stack** où je pourrai avoir un impact concret et continuer à apprendre.
 
-**🤖 IA au quotidien :** j'utilise **Claude**, **OpenAI** pour accélérer le développement et innover.
+**IA au quotidien :** j'utilise **Claude**, **OpenAI** pour accélérer le développement et innover.
 
-**🧠 Mes compétences sont indépendantes du langage :** j'ai travaillé avec React, Angular, Node.js, Java/Spring Boot et Python/FastAPI. Je m'adapte rapidement à toute nouvelle stack.
-
----
-
-## 🌟 Réalisations clés
-
-- 🤖 **Assistant IA temps réel** – livré en production (RAG, LLM, WebSockets)
-- 💳 **Système de paiement iOS** – 100+ nouveaux clients acquis (Stripe + RevenueCat)
-- 📊 **Plateforme SaaS** – 200+ utilisateurs (inscriptions, paiements, événements)
+**Mes compétences sont indépendantes du langage :** j'ai travaillé avec React, Angular, Node.js, Java/Spring Boot et Python/FastAPI. Je m'adapte rapidement à toute nouvelle stack.
 
 ---
 
-## 🛠️ Ma stack
+## Réalisations clés
+
+- **Assistant IA temps réel** – livré en production (RAG, LLM, WebSockets)
+- **Système de paiement iOS** – 100+ nouveaux clients acquis (Stripe + RevenueCat)
+- **Plateforme SaaS** – 200+ utilisateurs (inscriptions, paiements, événements)
+
+---
+
+## Ma stack
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### Backend
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -55,10 +54,7 @@ Je ne me contente pas d'écrire du code : je comprends le problème métier, j'a
 ### DevOps & Cloud
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ### IA & Data
