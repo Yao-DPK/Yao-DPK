@@ -66,18 +66,14 @@ Je ne me contente pas d'écrire du code : je comprends le problème métier, j'a
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Monitoring & Messaging
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-
 ---
 
 ## 🚀 Projets phares
 
-| Projet | Description | Stack |
-|--------|-------------|-------|
-| 🏀 **[OBC Platform](https://github.com/Yao-DPK)** | Plateforme SaaS de gestion de centre sportif (200+ licenciés) | React, NestJS, PostgreSQL, Docker, K8s |
+| Projet | Description | Liens |
+|---|---|---|
+| **Plateforme de gestion d'adhérents** | API REST sécurisée (JWT, multi-rôles), documents, paiements, PostgreSQL, Docker, CI/CD, tests d'intégration. | [Présentation](https://github.com/Yao-DPK/OBC_App) |
+| **Portfolio** | Site personnel — Next.js, TypeScript, Tailwind, i18n FR/EN, Turborepo. | [Code](<repo-portfolio>) · [Site](https://portfolio-pyke-27.vercel.app) |
 
 
 ---
