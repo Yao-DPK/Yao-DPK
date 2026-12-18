@@ -26,7 +26,7 @@ Je ne me contente pas d'écrire du code : je comprends le problème métier, j'a
 
 ## Réalisations clés
 
-- **Assistant IA temps réel** – livré en production (RAG, LLM, WebSockets)
+- **Assistant IA temps réel** – livré en production (APi OpenAI, WebSockets)
 - **Système de paiement iOS** – 100+ nouveaux clients acquis (Stripe + RevenueCat)
 - **Plateforme SaaS** – 200+ utilisateurs (inscriptions, paiements, événements)
 
